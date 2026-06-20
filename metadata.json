@@ -1,0 +1,6 @@
+{
+  "name": "AI Football Match Predictor",
+  "description": "An AI-powered football match predictor and player comparison tool. Provides highly detailed match analyst commentaries using Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
